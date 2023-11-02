@@ -59,7 +59,7 @@ Here's a breakdown of the key configuration options:
 - `results`: Defines how to extract results from the API response.
 - `result`: A block that maps individual search results from the API response.
 
-Most of these methods are explained in depth in the documentation for {SearchEngines::SearchEngineBuilder}.
+Most of these methods are explained in depth in the documentation for [SearchEngines::SearchEngineBuilder](http://docs.tenbluelinks.net/SearchEngines/SearchEngineBuilder.html).
 
 Customize the configuration according to your search engine's API specifications.
 
